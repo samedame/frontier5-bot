@@ -14,7 +14,6 @@
   "C": {
     "on": [
       "EFA",
-      "DBC",
       "VNQ"
     ]
   },
@@ -22,10 +21,10 @@
     "on": false
   },
   "E": {
-    "on": true
+    "on": false
   },
-  "last_bar": "2026-12-04",
-  "last_post_utc": "2026-12-05T03:00:30+00:00",
+  "last_bar": "2026-12-07",
+  "last_post_utc": "2026-12-07T20:45:42+00:00",
   "monitor": {
     "btc_invalid": false,
     "dd_level": 0,
@@ -37,6 +36,6 @@
       "E": false
     }
   },
-  "provisional_bar": null,
+  "provisional_bar": "2026-12-07",
   "status_month": "2026-12"
 }
