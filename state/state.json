@@ -13,6 +13,7 @@
   },
   "C": {
     "on": [
+      "SPY",
       "EFA",
       "DBC",
       "VNQ"
@@ -25,7 +26,7 @@
     "on": false
   },
   "last_bar": "2026-12-09",
-  "last_post_utc": "2026-12-09T20:45:45+00:00",
+  "last_post_utc": "2026-12-10T09:54:40+00:00",
   "monitor": {
     "btc_invalid": false,
     "dd_level": 0,
@@ -37,6 +38,6 @@
       "E": false
     }
   },
-  "provisional_bar": "2026-12-09",
+  "provisional_bar": null,
   "status_month": "2026-12"
 }
