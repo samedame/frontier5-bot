@@ -20,10 +20,10 @@
     "on": false
   },
   "E": {
-    "on": false
+    "on": true
   },
-  "last_bar": "2026-12-11",
-  "last_post_utc": "2026-12-12T11:24:50+00:00",
+  "last_bar": "2026-12-14",
+  "last_post_utc": "2026-12-14T20:45:33+00:00",
   "monitor": {
     "btc_invalid": false,
     "dd_level": 0,
@@ -35,6 +35,6 @@
       "E": false
     }
   },
-  "provisional_bar": null,
+  "provisional_bar": "2026-12-14",
   "status_month": "2026-12"
 }
