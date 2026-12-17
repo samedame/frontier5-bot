@@ -13,18 +13,17 @@
   },
   "C": {
     "on": [
-      "DBC",
-      "VNQ"
+      "DBC"
     ]
   },
   "D": {
     "on": false
   },
   "E": {
-    "on": false
+    "on": true
   },
-  "last_bar": "2026-12-16",
-  "last_post_utc": "2026-12-16T20:45:42+00:00",
+  "last_bar": "2026-12-15",
+  "last_post_utc": "2026-12-17T01:53:36+00:00",
   "monitor": {
     "btc_invalid": false,
     "dd_level": 0,
@@ -36,6 +35,6 @@
       "E": false
     }
   },
-  "provisional_bar": "2026-12-16",
+  "provisional_bar": null,
   "status_month": "2026-12"
 }
