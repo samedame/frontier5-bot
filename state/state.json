@@ -1,6 +1,6 @@
 {
   "A": {
-    "held": 0.6299742939311067
+    "held": 0.96436522153478
   },
   "B": {
     "holdings": [
@@ -13,6 +13,7 @@
   },
   "C": {
     "on": [
+      "SPY",
       "DBC",
       "VNQ"
     ]
@@ -23,8 +24,8 @@
   "E": {
     "on": false
   },
-  "last_bar": "2026-12-22",
-  "last_post_utc": "2026-12-24T01:45:01+00:00",
+  "last_bar": "2026-12-24",
+  "last_post_utc": "2026-12-24T20:45:46+00:00",
   "monitor": {
     "btc_invalid": false,
     "dd_level": 0,
@@ -36,6 +37,6 @@
       "E": false
     }
   },
-  "provisional_bar": null,
+  "provisional_bar": "2026-12-24",
   "status_month": "2026-12"
 }
